@@ -25,6 +25,10 @@ rounds:
     description: "No more superlatives can be given for this hallowed piece of road, a 1km stretch of Deagon's Racecourse Road. Look out for horse floats and crashing drones from above."
     links:
       - { label: Course, url: "https://www.strava.com/segments/26368423" }
+results:
+  source: chiron
+  type: series
+  id: 644d80af-1079-4df0-a30f-53b501f54583
 ---
 
 The Bush Turkey Classic is back for another year. This short course series takes place around the various wetlands and courses in the 4017 (and beyond). Each round features a different course.
